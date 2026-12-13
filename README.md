@@ -263,6 +263,7 @@
 - [Luigi's Mansion (GameCube)](https://nostaligafun.pages.dev/games/games-accualy/GC/LuigisMansion_Data/index.html), [2](https://github.com/alexboops/lmrip) - port by [ts](https://github.com/TS-DEV-DEBUG-V2)
 - [Machine Party](https://nawsif.github.io/html/mpweb) - port by [zaddy](http://zaddy.ftp.sh)
 - [Marble Blast Gold & Marble Blast Platinum](https://github.com/Vanilagy/MarbleBlast) - port by [Vanilagy](https://github.com/Vanilagy)
+- [Mario Kart Wii](https://github.com/4Sakens/mkw-web) - port by [4sakens](https://github.com/4Sakens)
 - [MECCHA CHAMELEON](https://github.com/mynamescrax/gamesforaetheris/tree/main/mechachameleon) - port by [crax](https://github.com/mynamescrax)
 - [Melatonin](https://melatonin.zaddy.space) - port by [zaddy](http://zaddy.ftp.sh)
 - [Meowdoku!](https://github.com/c00lkiddtech/md-) - port by [Oblivion](https://github.com/c00lkiddtech)
@@ -488,6 +489,7 @@
 
 
 ## Credits:
+- [4sakens](https://github.com/4Sakens)
 - [98Corbins](https://98.c0rbin.fun/)
 - [aj](https://github.com/ajtabjs)
 - [Alex Boops / Eric Larpman](https://github.com/AlexBoops)
