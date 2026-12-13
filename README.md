@@ -9,6 +9,7 @@
 - [A Difficult Game About Climbing](https://github.com/web-ports/adgac) - port by [bread](https://github.com/genizy)
 - [A Game About Digging A Hole](https://gameaboutdigging.pages.dev/) - port by [teaser.lua](https://github.com/teaserlua)
 - [A Game About Feeding A Black Hole](https://nostaligafun.pages.dev/games/games-accualy/OTHER/AGameAboutFeedingABlackHole/) - port by [ts](https://github.com/TS-DEV-DEBUG-V2)
+- [Andy's Apple Farm](https://github.com/genizy/web-port/tree/main/andys-apple-farm) - port by [bread](https://github.com/genizy)
 - [A Weird Game About Sausage](https://github.com/Down1oads/sausageweb) - port by [down1oads](https://github.com/Down1oads)
 - [Ages of Conflict](https://github.com/SomeRandomFella/portsandrips/tree/master/AgesOfConflict) - port by [sexyplankton](https://github.com/SomeRandomFella)
 - [Ages of Conflict 2](https://github.com/SomeRandomFella/portsandrips/tree/master/AgesOfConflict2) - port by [sexyplankton](https://github.com/SomeRandomFella)
