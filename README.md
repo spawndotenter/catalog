@@ -302,6 +302,7 @@
 - [Octodad: Dadliest Catch](https://octodad.zaddy.space) - port by [zaddy](http://zaddy.ftp.sh)
 - [OMORI](https://github.com/genizy/web-port/tree/main/omori-fixed) - Ported by [bread](https://github.com/genizy)
 - [One Night At Kim Jong Un's](https://github.com/usheje883-maker/One-Night-At-Kim-Jong-Un-s-Webport) - port by [ThatWirdGuy2](https://github.com/https://github.com/usheje883-maker)
+- [One Piece: Pirate Warriors 3](https://github.com/Kasisondr/one-piece-pw3-webport) - port by [kas](https://github.com/Kasisondr)
 - [One Potion Please!](https://github.com/ajtabjs/onepotionplease) - port by [aj](https://github.com/ajtabjs)
 - [One-armed cook](https://github.com/Down1oads/OACWEB) - port by [down1oads](https://github.com/Down1oads)
 - [Oneshot (Legacy)](https://github.com/67-Factory/oneshotthing) - ported by [Kitaylena](https://github.com/Kitaylena)
