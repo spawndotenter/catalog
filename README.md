@@ -102,6 +102,7 @@
 - [Cooking Fever](https://cf.zaddy.space) - port by [zaddy](http://zaddy.ftp.sh)
 - [Counter Strike 1.6](https://github.com/woahhcrackers/Global-Strike) - port by [crackers](https://github.com/woahhcrackers/Global-Strike)
 - [Counter Strike 2019](https://webstrike.me) - port by [onpeek](https://github.com/onpeek)
+- [CRACK](https://github.com/nawsif/crack-web) - port by [zaddy](http://zaddy.ftp.sh)
 - [Crashout Crew](https://github.com/larpinguser/dotripports/tree/main/CrashoutCrew-WebGL) - port by [x8r](https://github.com/x8rr)
 - [Cruelty Squad](https://github.com/imt00dizzy/cruelty-squad), [2](https://github.com/web-ports/cruelty-squad) - port by [dizzy](https://github.com/imt00dizzy)
 - [Cuphead](https://github.com/web-ports/cuphead/), [2](https://github.com/woahhcrackers/CupheadWeb) - Ported by [bread](https://github.com/genizy), Decomp by [SpanishFreddy](https://github.com/spanishfreddy) and [koi/_flixel](https://oldgrounds.xyz/)
