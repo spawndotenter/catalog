@@ -35,6 +35,7 @@
 - [Apes vs Helium](https://github.com/bubbls/UGS-Assets/tree/main/apesvshelium) - port by [slqnt](https://github.com/slqntdevss)
 - [Apotheon](https://github.com/degloved-net/Apotheon) - port by [gurtmuncher](https://github.com/gurtmuncher)
 - [Arco](https://github.com/degloved-net/arco) - port by [cirsius](https://github.com/cirsius)
+- [Astroneer](https://github.com/Kasisondr/astroneer-webport) - port by [kas](https://github.com/Kasisondr)
 - [-b](https://github.com/web-ports/baldi-mods/tree/main/-b) - port by [bog](https://github.com/puffrs)
 - [Backrooms](https://github.com/aKevbo/lumassets/tree/main/backrooms)
 - [Bad Parenting 1](https://nostaligafun.pages.dev/games/games-accualy/OTHER/BadParenting1_Data/index.html) - port by [ts](https://github.com/TS-DEV-DEBUG-V2)
