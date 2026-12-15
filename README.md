@@ -319,6 +319,7 @@
 - [Paint Drying Simulator](https://github.com/TheBlehLollipop/paint-drying-simulator) - port by [Lolipop](https://github.com/TheBlehLollipop)
 - [Paint the Town Red](https://github.com/Reeyuki/PttrWebport) - port by [reeyuki](https://github.com/Reeyuki)
 - [Papers, Please](https://github.com/dashiellbenton/ports/tree/main/papersplease) - Ported by [dasher](https://github.com/dashiellbenton)
+- [PaRappa the Rapper 2](https://github.com/woahhcrackers/PaRappa2Web/) - port by [crackers](https://github.com/woahhcrackers)
 - [Patrick’s Parabox](https://github.com/puffrs/patrickparaboxweb) - Ported by [bog](https://github.com/puffrs)
 - [PEAK](https://github.com/wasmdotrip/Peak-Port) - port by [dasher](https://github.com/dashiellbenton)
 - [Peaks of Yore](https://github.com/web-ports/peaks-of-yore) - port by [bread](https://github.com/genizy)
