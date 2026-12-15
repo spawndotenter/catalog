@@ -484,6 +484,7 @@
 - [while True: learn()](https://github.com/dashiellbenton/ports/tree/main/while-true-learn) - port by [dasher](https://github.com/dashiellbenton)
 - [White Knuckle](https://whiteknuckle-webport.pages.dev/) - port by [reeyuki](https://reeyuki.neocities.org/)
 - [Who's Your Daddy?](https://github.com/Reeyuki/daddygame), [2](https://github.com/web-ports/daddygame) - port by [reeyuki](https://reeyuki.neocities.org/)
+- [Windowkill](https://github.com/spawndotenter/windowkill-webport) - port by [spawndotenter](https://github.com/spawndotenter)
 - [Witch's Heart](https://github.com/genizy/web-port/tree/main/witch-heart) - port by [bread](https://github.com/genizy)
 - [Wizards in Shorts](https://github.com/Reeyuki/WizardsInShorts) - port by [reeyuki](https://reeyuki.neocities.org/)
 - [Wobble Dogs](https://github.com/Reeyuki/WobbleDogsWebport) - port by [reeyuki](https://reeyuki.neocities.org/)
