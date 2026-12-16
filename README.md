@@ -495,6 +495,7 @@
 - [Worldbox](https://gitlab.com/Shindo957-Official/worldfox) - port by [sexyplankton/SomeRandomFella](https://github.com/SomeRandomFella)
 - [Xash3D](https://github.com/btarg/Xash3D-Emscripten) - port by mittorn
 - [Yesterday's Meat](https://github.com/SoupcanUBG/Yesterdays-Meat) - port by [Soupcan](https://github.com/SoupcanUBG)
+- [You Don't Know Jack for OUYA](https://github.com/pivotanimationsforyou7-ship-it/ydkj-ouya-web)
 - [You Want Half a Mounds Bar](https://github.com/wasm-rip/You-Want-Half-A-Mounds-Bar-Web) - port by dude
 - [Your Only Move Is HUSTLE](https://github.com/obsidian-ports/Your-Only-Move-Is-HUSTLE), [2 (v0.13.0)](https://github.com/web-ports/yomi-hustle) - Port by [Nebelung](https://github.com/Nebelung-Dev) for [Obsidian Ports](https://github.com/obsidian-ports)
 - [Your Painting, Sir](https://nawsif.github.io/ypsrip/) - port by [ThatGuyGamer](https://discord.com/users/1193409847710994525)
