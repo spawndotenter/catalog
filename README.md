@@ -89,6 +89,7 @@
 - [Chasing Tails ~A Promise in the Snow~ ](https://github.com/gays-studio/chasingtails) - port by [aj](https://github.com/ajtabjs)
 - [Cheese Rollers](https://github.com/SomeRandomFella/portsandrips/tree/master/CheeseRollingWeb) - port by [sexyplankton/SomeRandomFella](https://github.com/SomeRandomFella)
 - [Chill with You: Lo-Fi Story](https://github.com/longurara/ChillWithYou_Wasm) - port by [Long](https://github.com/longurara/)
+- [Choicer Voicere](https://github.com/Nawsif/ChoicerVoicer) - port by [SonicJC](https://discord.com/users/1396213506721714179)
 - [Christmas Massacre](https://github.com/web-ports/christmas-massacre) - port by [98corbins](https://98.c0rbin.fun/)
 - [Chuchel](https://github.com/phaymq/chuchel-webport) - port by [swabbed](https://github.com/phaymq)
 - [Clash Royale](https://webroyale.dev/) - port by [SillyProotSoda](https://github.com/ytsodacan)
