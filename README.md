@@ -358,7 +358,7 @@
 - [Quake 3](https://q3.pieter.com/)
 - [Rabbids Go Home](https://github.com/teaserlua/rabbids-go-home-web-port) - port by [teaser.lua](https://github.com/teaserlua)
 - [Racing in Car 2021](https://nostaligafun.pages.dev/games/games-accualy/ANDROID/RacingInCar2021_Data/) - port by [ts](https://github.com/TS-DEV-DEBUG-V2)
-- [RAFT](https://github.com/genizy/web-port/tree/main/raft) - Ported by Ashen Arrow
+- [RAFT](https://github.com/genizy/web-port/tree/main/raft), [2](https://github.com/AlexBoops/Raft-Port) - Ported by Ashen Arrow, [Eric Larpman](https://github.com/AlexBoops)
 - [Rain World](https://stelight.games/play/webports/stellite.games/stellite/rain-world/) - Ported by [EndlessVortex](https://github.com/MovByte)
 - [Raldi's Crackhouse](https://github.com/woahhcrackers/RaldiWeb-LEGACY) - port by [crackers](https://github.com/woahhcrackers)
 - [Ravenfield](https://nostaligafun.pages.dev/games/games-accualy/OTHER/Ravenfield_Data/) - port by [ts](https://github.com/TS-DEV-DEBUG-V2)
